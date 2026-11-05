@@ -242,7 +242,7 @@ bel_janson = {
     home_region = STATE_WALLONIA
 
     religion = rel:catholic
-    ideology = ideology_modernizer
+    ideology = ideology_liberal_leader
     interest_group = ig_intelligentsia
 	#dna = mr_net_groen_van_prinsterer_guillaume
     birth_date = 1840.11.4
@@ -296,7 +296,7 @@ bel_destree = {
     home_region = STATE_WALLONIA
 
     religion = rel:catholic
-    ideology = ideology_social_democrat
+    ideology = ideology_state_socialist
     interest_group = ig_trade_unions
 	#dna = dna_charles_rogier
     birth_date = 1863.7.21
@@ -501,7 +501,7 @@ bel_daens = {
     home_region = STATE_FLANDERS
 
     religion = rel:catholic
-    ideology = ideology_modernizer
+    ideology = ideology_corporatist_leader
     interest_group = ig_devout
 	#dna = mr_net_groen_van_prinsterer_guillaume
     birth_date = 1804.1.31

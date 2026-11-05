@@ -358,11 +358,117 @@ Release 1.10.4
 Fixes:
 - Some clothing bug fix and template naming.
 
-Release 1.10.5
-(Game version 1.13.*)
+
+Release 1.11
+(Game version 1.15.*)
+
+Changes:
+
+- Compatibility with 1.15.*.
+- Korean translation.
+
+New Characters:
+
+- Jyotirao Phule
+- Savitribai Phule
+- Saad Zaghloul
+- Muhammad Abduh
+- Huda Sha’arawi
+- Mirza Malkom Khan
+- Sheikh Fazlollah Nouri
+- Seo Jae-pil
+- An Jung-geun
+- Phan Bội Châu
+- Phan Châu Trinh
+- Kartini
+- Begum Rokeya
+- Edward Wilmot Blyden
+- Samuel Ajayi Crowther
+- Ida B. Wells
+- Clorinda Matto de Turner
+- José Carlos Mariátegui
+- Apolinario Mabini
+- Isabelo de los Reyes
+- H.O.S. Tjokroaminoto
+- Tan Malaka
+- Sol Plaatje
+- Omar al-Mukhtar
 
 Removed Characters:
 
-- Maria Cristina de Borbon
+- Carlos Manuel de Céspedes
+- José Martí
+- Andrés Bonifacio
+- Anton Denikin
+- Konstanty Kalinowski
+- Constantine Paparrigopoulos
+- Taras Shevchenko
+- Guillaume Henri Dufour
+- Karl Lueger
+- Alfred Dreyfus
+- Émile Zola
+- John Russell
+- Richard Cobden
+- Alfred Hugenberg
+- Friedrich Engels
+- Albert Einstein
+- Jacob Grimm
+- Ferdinand Lasalle
+- Camillo Benso
+- Giovanni Gentile
+- Jozef Piłsudski
+- Ludwik Mierosławski
+- Joseph Stalin
+- Grigori Rasputin
+- Fyodor Dostoevsky
+- Leo Tolstoy
+- Grigory Zinoviev
+- Lev Kamenev
+- Mikhail Bakunin
+- Nikolai Bukharin
+- Alexander Kolchak
+- Anton Chekhov
+- Infante Carlos de Borbón
+- Maria Christina de Borbón
+- Fabian Gottlieb von Bellingshausen
+- Joshua Norton
+- John Brown
+- J. P. Morgan
+- Jefferson Davis
+- Robert Nelson
+- George-Étienne Cartier
+- John Strachan
+- John A. Macdonald
+- Wilfrid Laurier
 - Deodoro da Fonseca
-- Plinio Salgado
+- Plínio Salgado
+- Domingo Faustino Sarmiento
+- Julio Argentino Roca
+- Pedro Pablo Bermúdez
+- Felipe Santiago Salaverry
+- Agustín Gamarra
+- Miguel de San Román
+- José Antonio Maceo
+- Máximo Gómez
+- Faustin Soulouque
+- Juan Pablo Duarte
+- Bernardo Berro
+- Xiuquan Hong
+- Techeng Kung
+- Jawaharlal Nehru
+- Muhammad Ali Jinnah
+- Lakshmibai Newalkar
+- Emilio Aguinaldo
+- José Rizal
+- Tippu Tip
+- Tekle Haymanot of Gojjam
+- Ali ben Aïssa
+- Zibhebhu kaMaphitha Zulu
+
+Fixes:
+
+- Henri-Dominique Lacordaire's template naming.
+- Agvan Dorzhiev's culture.
+- Historical character dates.
+- DNA template naming conflicts with the base game.
+- Duplicate localization entries and Brazilian Portuguese localization folder.
